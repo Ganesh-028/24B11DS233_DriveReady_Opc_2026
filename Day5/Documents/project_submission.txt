@@ -1,0 +1,14 @@
+Project Submission Instructions
+
+When submitting an Agentic AI training project such as MailPilot, include the following required sections:
+
+1. Project Overview:
+   - Clearly state the project title, goal, and problem being solved.
+2. Code Implementation:
+   - Include clean, well-structured Python modules for each training day without hardcoding API keys.
+3. Requirements and Setup Instructions:
+   - Provide a requirements.txt file and .env.example template showing needed environment variables.
+4. Testing Evidence:
+   - Include unit tests and clearly note which tests are mocked vs. run against live APIs.
+5. Documentation (README.md):
+   - Document architecture, sample inputs/outputs, limitations, and security precautions.
