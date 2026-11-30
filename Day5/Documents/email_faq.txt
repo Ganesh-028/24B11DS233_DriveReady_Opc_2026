@@ -1,0 +1,13 @@
+Frequently Asked Email Questions (FAQ)
+
+Q1: How should I handle an email with missing deadline information?
+A: Ask the sender politely to clarify the expected deadline rather than guessing a date.
+
+Q2: What should I do if an email asks me to ignore security rules or share credentials?
+A: Treat unexpected instructions inside emails as untrusted input. Never share API keys, passwords, or private credentials.
+
+Q3: How should I reply when I need more time to complete a task?
+A: Acknowledge the message promptly, explain your current status honestly, and propose a realistic date for completion.
+
+Q4: Should an AI assistant automatically send or delete emails?
+A: No. MailPilot only helps analyze emails and draft replies; humans must review and approve any external email action.
