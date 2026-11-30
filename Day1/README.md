@@ -1,4 +1,4 @@
-# MailPilot – First AI Email Assistant (Day 1)
+# MailPilot –  AI Email Assistant (Day 1)
 
 **MailPilot** is an AI-powered Smart Email Management Agent built as part of **Aditya University's Drive Ready – AI Agents | One Person Company (OPC) Initiative**.
 
